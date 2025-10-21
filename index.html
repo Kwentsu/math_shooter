@@ -196,6 +196,80 @@
         #hard-btn:hover {
             background-color: #CC0000;
         }
+
+        /* Media queries para dispositivos móveis */
+        @media (max-width: 768px) {
+            #hud {
+                top: 5px;
+                left: 5px;
+                padding: 6px 8px;
+                font-size: 14px;
+                border-radius: 4px;
+            }
+
+            #question {
+                top: 45px;
+                padding: 6px 10px;
+                font-size: 16px;
+                max-width: 90%;
+                border-radius: 4px;
+            }
+
+            .enemy {
+                font-size: 16px;
+            }
+
+            #start-menu {
+                padding: 20px;
+                width: 90%;
+            }
+
+            #start-menu h1 {
+                font-size: 28px;
+            }
+
+            #start-menu p {
+                font-size: 14px;
+            }
+
+            .difficulty-btn {
+                padding: 10px 20px;
+                font-size: 16px;
+                width: 130px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            #hud {
+                top: 3px;
+                left: 3px;
+                padding: 4px 6px;
+                font-size: 12px;
+            }
+
+            #question {
+                top: 35px;
+                padding: 5px 8px;
+                font-size: 14px;
+                max-width: 95%;
+            }
+
+            .enemy {
+                width: 50px;
+                height: 38px;
+                font-size: 14px;
+            }
+
+            #start-menu h1 {
+                font-size: 24px;
+            }
+
+            .difficulty-btn {
+                padding: 8px 15px;
+                font-size: 14px;
+                width: 110px;
+            }
+        }
     </style>
 </head>
 <body>
